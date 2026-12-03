@@ -29,6 +29,12 @@ A wheel encoder triggers a line-scan camera as the inspection platform moves. We
 
 A laboratory system collects wired and wireless measurements across five bearing test rigs. Each Linux test station logs data locally and synchronizes it to a central database. A desktop interface and a headless mode let operators use the same acquisition system for interactive and unattended runs.
 
+### CUDA kernel practice with TensorTonic
+
+I implemented C++/CUDA kernels for matrix transpose, 1D and 2D convolution, and activations including GELU. The exercises cover two-dimensional launch grids, row-major indexing, and bounds checks.
+
+[CUDA exercise implementations](https://github.com/Venom-Ocelot/TensorTonic-Solutions)
+
 ## Research and publications
 
 - **Railway track inspection with computer vision** · M.S. thesis in progress. My research investigates how to acquire and calibrate imagery for assessing rail anchor conditions. [UTRGV thesis supervision listing](https://faculty.utrgv.edu/constantine.tarawneh/resume.pdf#page=20)
