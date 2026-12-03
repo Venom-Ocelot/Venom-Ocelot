@@ -19,7 +19,7 @@ In a graduate team project, we used a low-resolution model to scan each steel st
 
 In warm, batch-one TensorRT FP16 tests on an RTX 4070, the selective model reached **1.507 ms p95** versus **1.930 ms** for the full-resolution baseline at **73.16% and 72.76% Dice**, respectively, on 384 validation strips. These figures come from the final team report for that test setup.
 
-[Project code and initial experiments](https://github.com/Venom-Ocelot/adaptive-resolution-steel-defect-segmentation)
+[TensorRT benchmark and replay code](https://github.com/Venom-Ocelot/adaptive-resolution-steel-defect-segmentation/tree/master/benchmark) · [Project code and initial experiments](https://github.com/Venom-Ocelot/adaptive-resolution-steel-defect-segmentation)
 
 ### Motion-synchronized imaging for rail anchor inspection
 
